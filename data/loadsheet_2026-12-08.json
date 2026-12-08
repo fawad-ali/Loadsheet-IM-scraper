@@ -1,0 +1,55 @@
+{
+  "scrape_date": "2026-12-08",
+  "target_date": "Dec 8, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-CZ0CK145269",
+      "summary": {
+        "total_orders": 10,
+        "total_invoice_payment": "20001.16",
+        "order_ref_numbers": [
+          {
+            "ref": "IM-49671",
+            "amount": "3423.25"
+          },
+          {
+            "ref": "IM-49683",
+            "amount": "746.14"
+          },
+          {
+            "ref": "IM-49704",
+            "amount": "0.00"
+          },
+          {
+            "ref": "IM-49736",
+            "amount": "0.00"
+          },
+          {
+            "ref": "IM-49789",
+            "amount": "2326.94"
+          },
+          {
+            "ref": "IM-49795",
+            "amount": "3148.24"
+          },
+          {
+            "ref": "IM-49801",
+            "amount": "0.00"
+          },
+          {
+            "ref": "IM-49821",
+            "amount": "0.00"
+          },
+          {
+            "ref": "IM-49822",
+            "amount": "656.59"
+          },
+          {
+            "ref": "BD-1156",
+            "amount": "9700.00"
+          }
+        ]
+      }
+    }
+  ]
+}
