@@ -1,0 +1,212 @@
+{
+  "scrape_date": "2026-12-16",
+  "target_date": "Dec 16, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-XGU1H359908",
+      "summary": {
+        "total_orders": 1,
+        "total_invoice_payment": "0.00",
+        "order_ref_numbers": [
+          {
+            "ref": "IM-50168",
+            "amount": "0.00"
+          }
+        ]
+      }
+    },
+    {
+      "loadsheet_number": "LDS-1M0LS791185",
+      "summary": {
+        "total_orders": 46,
+        "total_invoice_payment": "110737.50",
+        "order_ref_numbers": [
+          {
+            "ref": "IM-49876",
+            "amount": "5000.00"
+          },
+          {
+            "ref": "IM-49878",
+            "amount": "4250.00"
+          },
+          {
+            "ref": "IM-50100",
+            "amount": "3306.10"
+          },
+          {
+            "ref": "IM-50131",
+            "amount": "2525.71"
+          },
+          {
+            "ref": "IM-49799",
+            "amount": "2089.00"
+          },
+          {
+            "ref": "IM-49863",
+            "amount": "0.00"
+          },
+          {
+            "ref": "IM-49882",
+            "amount": "0.00"
+          },
+          {
+            "ref": "IM-50069",
+            "amount": "0.00"
+          },
+          {
+            "ref": "IM-50077",
+            "amount": "3217.72"
+          },
+          {
+            "ref": "IM-50092",
+            "amount": "2573.86"
+          },
+          {
+            "ref": "IM-50094",
+            "amount": "539.77"
+          },
+          {
+            "ref": "IM-50095",
+            "amount": "1561.00"
+          },
+          {
+            "ref": "IM-50099",
+            "amount": "0.00"
+          },
+          {
+            "ref": "IM-50102",
+            "amount": "5580.72"
+          },
+          {
+            "ref": "IM-50107",
+            "amount": "942.10"
+          },
+          {
+            "ref": "IM-50108",
+            "amount": "3094.78"
+          },
+          {
+            "ref": "IM-50109",
+            "amount": "1696.09"
+          },
+          {
+            "ref": "IM-50110",
+            "amount": "1524.83"
+          },
+          {
+            "ref": "IM-50111",
+            "amount": "2154.46"
+          },
+          {
+            "ref": "IM-50118",
+            "amount": "3630.55"
+          },
+          {
+            "ref": "IM-50122",
+            "amount": "0.00"
+          },
+          {
+            "ref": "IM-50123",
+            "amount": "3530.56"
+          },
+          {
+            "ref": "IM-50124",
+            "amount": "2189.11"
+          },
+          {
+            "ref": "IM-50125",
+            "amount": "944.68"
+          },
+          {
+            "ref": "IM-50126",
+            "amount": "0.00"
+          },
+          {
+            "ref": "IM-50130",
+            "amount": "3229.60"
+          },
+          {
+            "ref": "IM-50132",
+            "amount": "1462.45"
+          },
+          {
+            "ref": "IM-50133",
+            "amount": "380.38"
+          },
+          {
+            "ref": "IM-50134",
+            "amount": "941.71"
+          },
+          {
+            "ref": "IM-50135",
+            "amount": "2267.32"
+          },
+          {
+            "ref": "BD-1205",
+            "amount": "1719.00"
+          },
+          {
+            "ref": "BD-1210",
+            "amount": "3019.00"
+          },
+          {
+            "ref": "BD-1211",
+            "amount": "3019.00"
+          },
+          {
+            "ref": "BD-1212",
+            "amount": "5719.00"
+          },
+          {
+            "ref": "BD-1213",
+            "amount": "1919.00"
+          },
+          {
+            "ref": "BD-1214",
+            "amount": "3019.00"
+          },
+          {
+            "ref": "BD-1215",
+            "amount": "1919.00"
+          },
+          {
+            "ref": "BD-1216",
+            "amount": "3019.00"
+          },
+          {
+            "ref": "BD-1217",
+            "amount": "3719.00"
+          },
+          {
+            "ref": "BD-1218",
+            "amount": "6719.00"
+          },
+          {
+            "ref": "BD-1219",
+            "amount": "1919.00"
+          },
+          {
+            "ref": "BD-1220",
+            "amount": "4720.00"
+          },
+          {
+            "ref": "BD-1221",
+            "amount": "3019.00"
+          },
+          {
+            "ref": "BD-1222",
+            "amount": "3719.00"
+          },
+          {
+            "ref": "BD-1223",
+            "amount": "1919.00"
+          },
+          {
+            "ref": "BD-1224",
+            "amount": "3019.00"
+          }
+        ]
+      }
+    }
+  ]
+}
