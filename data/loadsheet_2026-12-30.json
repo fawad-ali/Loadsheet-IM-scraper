@@ -1,0 +1,83 @@
+{
+  "scrape_date": "2026-12-30",
+  "target_date": "Dec 30, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-5VYU7919934",
+      "summary": {
+        "total_orders": 17,
+        "total_invoice_payment": "62591.40",
+        "order_ref_numbers": [
+          {
+            "ref": "IM-50531",
+            "amount": "5819.00"
+          },
+          {
+            "ref": "IM-50535",
+            "amount": "4975.00"
+          },
+          {
+            "ref": "IM-50219",
+            "amount": "4377.40"
+          },
+          {
+            "ref": "IM-50477",
+            "amount": "3676.00"
+          },
+          {
+            "ref": "IM-50437",
+            "amount": "0.00"
+          },
+          {
+            "ref": "IM-50461",
+            "amount": "0.00"
+          },
+          {
+            "ref": "IM-50508",
+            "amount": "0.00"
+          },
+          {
+            "ref": "BD-1369",
+            "amount": "3519.00"
+          },
+          {
+            "ref": "BD-1370",
+            "amount": "3019.00"
+          },
+          {
+            "ref": "BD-1371",
+            "amount": "1919.00"
+          },
+          {
+            "ref": "BD-1372",
+            "amount": "3019.00"
+          },
+          {
+            "ref": "BD-1373",
+            "amount": "3219.00"
+          },
+          {
+            "ref": "BD-1374",
+            "amount": "3020.00"
+          },
+          {
+            "ref": "BD-1375",
+            "amount": "5719.00"
+          },
+          {
+            "ref": "BD-1376",
+            "amount": "3320.00"
+          },
+          {
+            "ref": "BD-1377",
+            "amount": "15071.00"
+          },
+          {
+            "ref": "BD-1378",
+            "amount": "1919.00"
+          }
+        ]
+      }
+    }
+  ]
+}
